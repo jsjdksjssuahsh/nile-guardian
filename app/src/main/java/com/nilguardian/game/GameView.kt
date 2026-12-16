@@ -479,7 +479,7 @@ class GameView(context: Context) : SurfaceView(context), SurfaceHolder.Callback,
         c.drawText(s, x, y, textPaint)
     }
 
-    private fun draw(c: Canvas) {
+        override fun draw(c: Canvas) {
         c.drawColor(0xFFD9B873.toInt())
         val camX = px - w / 2f
         val camY = py - h / 2f
